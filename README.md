@@ -1,2 +1,5 @@
-# stone_paper_scissor
-This is a Project Based on DOM manipulation (Document Object Model).It is a stone paper scissor UI is made using raw css .&lt;br> It has attractive UI and computer choice
+This is a project based on DOM Manipulation (Document Object Model).
+<br>
+It is a Stone Paper Scissor game, and the complete UI is made using raw CSS.
+<br>
+The game has an attractive interface and includes a computer auto-choice system.
